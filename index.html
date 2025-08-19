@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Laiba Zehra</title>
+    <meta name="description" content="Weather App with smart theme system - first visit defaults to light mode, return visits remember your preference">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-section">
+            <div class="logo">
+                <i class="fas fa-cloud-sun"></i>
+            </div>
+            <div class="brand-info">
+                <h2>Weather App</h2>
+                <p>by Laiba Zehra</p>
+            </div>
+        </div>
+        
+        <div class="header-controls">
+            <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <div class="container">
+            <h1>Weather App</h1>
+            
+
+            
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Enter city name..." id="cityInput">
+                <button class="search-btn" onclick="getWeather()">
+                    <i class="fas fa-search"></i> Get Weather
+                </button>
+            </div>
+            
+            <div class="theme-info">
+                <small>
+                    <i class="fas fa-info-circle"></i>
+                    <span id="themeInfo">Theme system: First visit defaults to light mode</span>
+                </small>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+            </div>
+
+            <div class="error" id="error"></div>
+
+            <div class="weather-info" id="weatherInfo">
+                <div class="city-name" id="cityName"></div>
+                <div class="temperature" id="temperature"></div>
+                <div class="description" id="description"></div>
+                <img class="weather-icon" id="weatherIcon" alt="Weather Icon">
+                
+                <div class="details">
+                    <div class="detail-item">
+                        <div class="detail-label">
+                            <i class="fas fa-tint"></i> Humidity
+                        </div>
+                        <div class="detail-value" id="humidity"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">
+                            <i class="fas fa-wind"></i> Wind Speed
+                        </div>
+                        <div class="detail-value" id="windSpeed"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">
+                            <i class="fas fa-compress-alt"></i> Pressure
+                        </div>
+                        <div class="detail-value" id="pressure"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">
+                            <i class="fas fa-thermometer-half"></i> Feels Like
+                        </div>
+                        <div class="detail-value" id="feelsLike"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-logo">
+                    <i class="fas fa-cloud-sun"></i>
+                </div>
+                <div class="footer-text">
+                    © 2024 Weather App. Created with ❤️ by Laiba Zehra
+                </div>
+            </div>
+            
+            <div class="footer-social">
+                <span class="footer-social-icon" title="Facebook" onclick="handleSocialClick('Facebook')">
+                    <i class="fab fa-facebook-f"></i>
+                </span>
+                <span class="footer-social-icon" title="Twitter" onclick="handleSocialClick('Twitter')">
+                    <i class="fab fa-twitter"></i>
+                </span>
+                <span class="footer-social-icon" title="Instagram" onclick="handleSocialClick('Instagram')">
+                    <i class="fab fa-instagram"></i>
+                </span>
+                <span class="footer-social-icon" title="LinkedIn" onclick="handleSocialClick('LinkedIn')">
+                    <i class="fab fa-linkedin-in"></i>
+                </span>
+                <span class="footer-social-icon" title="GitHub" onclick="handleSocialClick('GitHub')">
+                    <i class="fab fa-github"></i>
+                </span>
+                <span class="footer-social-icon" title="Portfolio" onclick="handleSocialClick('Portfolio')">
+                    <i class="fas fa-globe"></i>
+                </span>
+                <span class="footer-social-icon" title="Email" onclick="handleSocialClick('Email')">
+                    <i class="fas fa-envelope"></i>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
